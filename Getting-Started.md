@@ -15,6 +15,8 @@
 - Open the workspace named ecommerce which is in the .venv/project/ecommerce folder
 
 **Step 2** 
+- Press f5 <br/>
+**or**
 - Make sure your terminal is open in the ecommerce folder
 - Enter `python ../manage.py runserver` 
 
