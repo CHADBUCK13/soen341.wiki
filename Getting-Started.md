@@ -24,11 +24,11 @@
 
 ### Errors
 
-**If you get this error:** _ImportError: Couldn't import Django. Are you sure it's installed and available on your PYTHONPATH environment variable? Did you forget to activate a virtual environment?_ <br/>
+- **If you get this error:** _ImportError: Couldn't import Django. Are you sure it's installed and available on your PYTHONPATH environment variable? Did you forget to activate a virtual environment?_ <br/>
 Do
 `cd ..\..\..`
 `.venv\scripts\activate`
 Then cd back to the correct folder or open a new terminal
 
-**If you get this popup:** _Select Python Interpreter_ or _could not resolve django_ <br/>
+- **If you get this popup:** _Select Python Interpreter_ or _could not resolve django_ <br/>
 Press ctrl+shift+p and search for select python interpreter and choose the one with the path that includes .venv
