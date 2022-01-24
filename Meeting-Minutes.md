@@ -25,4 +25,7 @@ Work/Decisions:
 - Setup Pull Request Policies
 - Setup Environment for Django
 
+Next Meeting:
+- Update README.md
+- Create some User Stories
 
