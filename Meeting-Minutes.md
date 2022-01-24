@@ -15,7 +15,7 @@ Work/Decisions:
 Work/Decisions to be done at the next meeting:
 - Choose Technology/Framework for Frontend & Backend
 
-# Meeting #2 - January 23, 2022 - 8:00pm to 8:25pm
+# Meeting #2 - January 23, 2022 - 8:00pm to 8:30pm
 
 Using Django Framework for Frontend.
 Firebase Database will be used.
