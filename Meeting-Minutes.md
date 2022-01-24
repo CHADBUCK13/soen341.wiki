@@ -18,6 +18,7 @@ Work/Decisions to be done at the next meeting:
 # Meeting #2 - January 23, 2022 - 8:00pm to 
 
 Using Django Framework for Frontend 
+Firebase Database will be used
 
 Work/Decisions
 - Setup Kanban Board
