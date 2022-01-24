@@ -15,5 +15,13 @@ Work/Decisions:
 Work/Decisions to be done at the next meeting:
 - Choose Technology/Framework for Frontend & Backend
 
+# Meeting #2 - January 23, 2022 - 8:00pm to 
+
+Using Django Framework for Frontend 
+
+Work/Decisions
+- Setup Kanban Board
+- Setup Pull Request Policies
+- Setup Environment for Django
 
 
