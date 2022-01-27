@@ -29,3 +29,4 @@ Next Meeting:
 - Update README.md
 - Create some User Stories
 
+# Meeting #3 - January 27, 2022 - 1:00pm to
