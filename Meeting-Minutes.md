@@ -4,6 +4,7 @@
 Upcoming Meeting Schedule: 
 - Sunday @ 8:00pm or 9:00pm
 - Thursday @ 1:00pm
+- Friday @ 1:27pm with TA (Team 9)
 
 Work/Decisions:
 - Create Git Project
