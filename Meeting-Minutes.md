@@ -42,3 +42,13 @@ Next Meeting:
 - Setup Unit Testing.
 - Setup Database Documents.
 
+## Meeting #4 - January 30, 2022 - 8:00pm to 8:15pm
+
+Work/Decisions:
+- Assigning issues to team members
+- Focusing on two epic stories
+- Setup project folders (models, views, etc...)
+
+Next Meeting:
+- Discuss work done
+- Talk about testing: coverage & unit testing
