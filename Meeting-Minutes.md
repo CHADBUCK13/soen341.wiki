@@ -52,3 +52,14 @@ Work/Decisions:
 Next Meeting:
 - Discuss work done
 - Talk about testing: coverage & unit testing
+
+## Meeting #5 - February 3, 2022 - 2:00pm to 2:40pm
+
+Work/Decisions:
+- Transfer tasks to ZenHub for ease of use
+- Add estimates to tasks
+- Create user stories for epics
+- Reviewing Pull Requests
+
+Next Meeting:
+- Work on assigned tasks
