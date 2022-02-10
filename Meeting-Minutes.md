@@ -71,5 +71,5 @@ Work/Decisions:
 - Demo work done for each team member
 
 Next Meeting:
-- 
+
 
