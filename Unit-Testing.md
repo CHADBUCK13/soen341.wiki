@@ -1,4 +1,4 @@
-## Install Coverage
+## Installing Coverage
 - Use "pip install coverage".
 
 ## Setting Up Testing Environment
