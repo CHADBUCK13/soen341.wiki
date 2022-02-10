@@ -63,3 +63,13 @@ Work/Decisions:
 
 Next Meeting:
 - Work on assigned tasks
+
+## Meeting #6 - February 10, 2022 - 1:00pm to 1:35pm
+
+Work/Decisions:
+- Tutorial on testing (Unit testing + coverage)
+- Demo work done for each team member
+
+Next Meeting:
+- 
+
