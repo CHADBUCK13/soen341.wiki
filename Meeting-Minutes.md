@@ -72,11 +72,12 @@ Work/Decisions:
 
 Next Meeting:
 
-## Meeting #7 - February 13, 2022 - 6:00pm to 6:05pm
+## Meeting #7 - February 13, 2022 - 6:00pm to 6:15pm
 
 Work/Decisions:
 - Continuous integration expected to be done on Monday.
 - Account Creation done. (Need CSS and finding bugs).
+- Navigation for item browsing done.
 
 Next Meeting:
 
