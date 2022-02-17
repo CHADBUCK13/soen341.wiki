@@ -83,4 +83,19 @@ Work/Decisions:
 
 Next Meeting:
 
+## Meeting #8 - February 17, 2022 - 1:00pm to 1:20pm
+
+Work/Decisions:
+- Adding User Stories in the backlog for sprint 3.
+- Finish sprint 2 before 11:59pm.
+- Reviewing and making sure that everything is done for sprint 2.
+- Solving remaining issues about sprint 2.
+
+Next Meeting:
+- Start sprint 3.
+- Assign user stories and tasks for sprint 3.
+
+# SPRINT 3
+
+
 
