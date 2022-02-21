@@ -97,5 +97,15 @@ Next Meeting:
 
 # SPRINT 3
 
+## Meeting #9 - February 20, 2022 - 8:00pm to 8:20pm
+
+Work/Decisions:
+- Assigning User Stories to members. 
+
+Next Meeting:
+- Moved to Sunday.
+
+
+
 
 
