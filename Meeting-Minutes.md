@@ -105,6 +105,10 @@ Work/Decisions:
 Next Meeting:
 - Moved to Sunday.
 
+## Meeting #10 - February 27, 2022 - 8:00pm to 8:20pm
+
+Work/Decisions:
+- Planning for march break. (Work expected to be done by some members).
 
 
 
