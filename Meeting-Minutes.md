@@ -110,6 +110,21 @@ Next Meeting:
 Work/Decisions:
 - Planning for march break. (Work expected to be done by some members).
 
+## Meeting #11 - March 1, 2022 - 1:30pm to 2:00pm
+
+Work/Decisions:
+- Setting up Docker integration.
+- Setting up Item Creation.
+
+Next Meeting:
+- Finish Account Creation Epic
+- Finish Item Browsing Epic
+
+
+
+
+
+
 
 
 
