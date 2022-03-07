@@ -120,10 +120,15 @@ Next Meeting:
 - Finish Account Creation Epic
 - Finish Item Browsing Epic
 
+## Meeting #12 - March 6, 2022 - 8:00pm to 8:30pm
 
+Work/Decisions:
+- Docker set up issues (Coming up with fixes)
+- Nav Bar to be completed
 
-
-
+Next Meeting:
+- Write user stories for checking out
+- Have Pull Requests Ready.
 
 
 
