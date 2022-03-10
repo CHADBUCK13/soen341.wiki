@@ -130,6 +130,16 @@ Next Meeting:
 - Write user stories for checking out
 - Have Pull Requests Ready.
 
+## Meeting #13 - March 10, 2022 - 1:00pm to 1:30pm
 
+Work/Decisions:
+- Finish Add Items
+- Work on Item Browsing Frontend
+- Shopping Cart (Banking Info done) (Checkout done soon)
+- Acceptance Testing (Add it to user stories)
+
+Next Meeting:
+- Finish the Item Browsing Frontend
+- Finish User Stories that are currently being worked on
 
 
