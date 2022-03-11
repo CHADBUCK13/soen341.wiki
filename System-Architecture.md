@@ -7,4 +7,9 @@ _This figure shows a horizontal view of the system architecture._
 
 ![](https://github.com/CHADBUCK13/soen341/blob/main/resources/Screenshot%202022-01-24%20100057.png)
 
-_This figure shows how the data is abstracted through each layer_
+_This figure shows how the data is abstracted through each layer
+
+
+
+
+_This figure shows how data is manipulated by, displayed to the user 
