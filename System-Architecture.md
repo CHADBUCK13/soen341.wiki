@@ -12,4 +12,4 @@ _This figure shows how the data is abstracted through each layer._
 
 ![](https://github.com/CHADBUCK13/soen341/blob/main/resources/Screenshot%202022-03-11%20140340.png)
 
-_This figure shows how data is manipulated by, displayed to the user._ 
+_This figure shows how data is manipulated by and displayed to the user._ 
