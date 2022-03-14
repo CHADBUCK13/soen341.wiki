@@ -142,4 +142,16 @@ Next Meeting:
 - Finish the Item Browsing Frontend
 - Finish User Stories that are currently being worked on
 
+## Meeting #14 - March 13, 2022 - 8:00pm to 8:30pm
 
+Work/Decisions
+- Almost done all the work for all 3 core features
+- Finishing touches on Item Browsing frontend, Shopping Cart backend
+- Check Out backend done
+- Shopping cart and Check out frontend still requires some work
+- Unit test coverage at 65% but will go down because PRs will be coming in
+- Acceptance testing missing for 4 user stories (will get done before Thursday)
+
+Next Meeting:
+- Make sure everything is done for Sprint 3
+- Plan for Sprint 4
