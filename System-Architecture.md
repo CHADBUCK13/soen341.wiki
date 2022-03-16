@@ -13,3 +13,7 @@ _This figure shows how the data is abstracted through each layer._
 ![](https://github.com/CHADBUCK13/soen341/blob/main/resources/Screenshot%202022-03-11%20140340.png)
 
 _This figure shows how data is manipulated by and displayed to the user._ 
+
+![](https://github.com/CHADBUCK13/soen341/blob/main/resources/Screenshot%202022-03-16%20165414.png)
+
+_This figure shows the breakdown of the above MVC architecture model._ 
