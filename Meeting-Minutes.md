@@ -155,3 +155,12 @@ Work/Decisions
 Next Meeting:
 - Make sure everything is done for Sprint 3
 - Plan for Sprint 4
+
+## Meeting #15 - March 17, 2022 - 1:00pm to 1:30pm
+
+Work/Decisions
+- Almost done all the work for all 3 core features
+- Plan for Sprint 4
+
+Next Meeting:
+- Plan for Sprint 4
