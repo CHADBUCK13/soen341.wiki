@@ -164,3 +164,17 @@ Work/Decisions
 
 Next Meeting:
 - Plan for Sprint 4
+
+# SPRINT 4
+
+## Meeting #16 - March 20, 2022 - 8:00pm to 8:25pm
+
+Work/Decisions
+- Finding Improvements to work on.
+- Work on UI
+- Improvement needed for orders page, search bar, more testing
+
+Next Meeting:
+- Work on Tasks
+- Find tasks to work on (improvements) and add issues for them.
+
