@@ -1,0 +1,3 @@
+This project uses the [pylint](https://pylint.org/) linter with default settings. Pylint follows best practices for python style. 
+
+To use Pylint, simply run the command `pip install pylint` in your venv. The on VSCode, press ctrl+shift+p and type Python: Select Linter, choose this option and select pylint. Now when you save the page you will see suggestions from Pylint. To auto-format your spacing (you should do this on every page to save time) do alt + shift + f. If you get a prompt at the bottom left, choose black. 
