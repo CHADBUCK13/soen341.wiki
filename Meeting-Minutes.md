@@ -178,3 +178,10 @@ Next Meeting:
 - Work on Tasks
 - Find tasks to work on (improvements) and add issues for them.
 
+## Meeting #17 - March 28, 2022 - 8:00pm to 8:15pm
+- Continuing work on item page and item search until March 31st
+- Refactoring code according to Pylint until March 31st
+
+Next Meeting:
+- Discuss finishing touches 
+- Discuss presentation and report task distribution
