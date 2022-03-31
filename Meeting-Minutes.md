@@ -185,3 +185,13 @@ Next Meeting:
 Next Meeting:
 - Discuss finishing touches 
 - Discuss presentation and report task distribution
+
+## Meeting #18 - March 31, 2022 - 2:00pm to 2:20pm
+- Refactoring code according to Pylint
+- Discussing finishing touches
+- Discussing presentation and report task distribution
+
+Next Meeting:
+- Final Meeting 
+- Finish all our tasks
+
