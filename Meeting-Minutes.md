@@ -199,3 +199,5 @@ Next Meeting:
 - Refactoring code according to Pylint before Thursday
 - Discussing presentation and report task distribution (Give presentation part to each)
 
+Next Meeting:
+- Prepare presentation
