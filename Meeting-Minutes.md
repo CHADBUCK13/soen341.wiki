@@ -195,3 +195,7 @@ Next Meeting:
 - Final Meeting 
 - Finish all our tasks
 
+## Meeting #19 - April 3, 2022 - 8:00pm to 8:30pm
+- Refactoring code according to Pylint before Thursday
+- Discussing presentation and report task distribution (Give presentation part to each)
+
